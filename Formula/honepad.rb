@@ -3,8 +3,8 @@ class Honepad < Formula
 
   desc "Local CLI for public practice problems"
   homepage "https://github.com/honepad/honepad"
-  url "https://github.com/honepad/honepad/releases/download/v0.2.10/honepad-0.2.10.tar.gz"
-  sha256 "6d2a46a0a8d334250a8dd17ebc7314437fb6a256da8a5d243009c87ef864a51a"
+  url "https://github.com/honepad/honepad/releases/download/v0.2.11/honepad-0.2.11.tar.gz"
+  sha256 "cbe4a839671fa63a2f395437601e92580d55fd6663afbbd3b5fbfcad53dd6184"
   license "Apache-2.0"
 
   depends_on "python@3.13"
